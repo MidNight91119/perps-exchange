@@ -1,7 +1,6 @@
 # Perpetual Futures Exchange (Go)
 
-A perpetual-futures exchange backend written in Go from scratch: order book, matching engine, margin,
-positions, funding and liquidation. The trading logic is the point, so it's all plain Go with no framework.
+I’m building a perpetual futures exchange in Go. The current prototype accepts limit orders, reserves the required margin and keeps bids and asks ordered by price. Matching, funding and liquidation are later milestones. The sections below describe the design and the roadmap tracks what works today.
 
 ## The problem
 
@@ -69,6 +68,8 @@ the contract tests compare to 8 decimal places. Moving to fixed-point integers i
 go run .                 # listens on :3000
 bun install && bun run test   # black-box contract suite in tests/, runs against :3000
 ```
+
+[Project notes on Ayush Bhagwat’s portfolio](https://ayushbhagwat.com/projects/perps-exchange)
 
 ## Roadmap
 
