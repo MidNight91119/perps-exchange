@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="610" viewBox="0 0 960 610" role="img" aria-label="Price ladder for a 10x long from 100: deposit left is 100 at 100, 50 at 95, 5 at the 90.5 liquidation price and 0 at the 90 bankruptcy price.">
+<title>Price ladder for a 10x long from 100: deposit left is 100 at 100, 50 at 95, 5 at the 90.5 liquidation price and 0 at the 90 bankruptcy price.</title>
+<rect x="1" y="1" width="958" height="608" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="32" y="46" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111827">From entry to bankruptcy</text>
+<text x="32" y="72" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#6B7280">A 10x long of 10 units from 100: deposit 100, maintenance margin 5. The mark price falls.</text>
+<line x1="230.0" y1="118.0" x2="230.0" y2="130.0" stroke="#16A34A" stroke-width="1"/>
+<line x1="230.0" y1="130.0" x2="230.0" y2="510.0" stroke="#16A34A" stroke-width="8"/>
+<line x1="230.0" y1="510.0" x2="230.0" y2="530.0" stroke="#D97706" stroke-width="8"/>
+<line x1="230.0" y1="530.0" x2="230.0" y2="565.0" stroke="#DC2626" stroke-width="8"/>
+<line x1="222.0" y1="130.0" x2="238.0" y2="130.0" stroke="#111827" stroke-width="2"/>
+<text x="212.0" y="135.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="end">100  entry</text>
+<rect x="270.0" y="119.0" width="240.0" height="22.0" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="520.0" y="135.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="start">deposit left 100</text>
+<line x1="222.0" y1="330.0" x2="238.0" y2="330.0" stroke="#111827" stroke-width="2"/>
+<text x="212.0" y="335.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111827" text-anchor="end">95</text>
+<rect x="270.0" y="319.0" width="120.0" height="22.0" rx="4" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="400.0" y="335.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="start">deposit left 50: still safe</text>
+<line x1="222.0" y1="510.0" x2="238.0" y2="510.0" stroke="#111827" stroke-width="2"/>
+<text x="212.0" y="515.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="end">90.5  liquidation price</text>
+<rect x="270.0" y="499.0" width="12.0" height="22.0" rx="4" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="292.0" y="515.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#78350F" text-anchor="start">5 left = the buffer: the exchange closes the position</text>
+<line x1="222.0" y1="530.0" x2="238.0" y2="530.0" stroke="#111827" stroke-width="2"/>
+<text x="212.0" y="535.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="end">90  bankruptcy price</text>
+<text x="280.0" y="535.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7F1D1D" text-anchor="start">0 left: any further loss is money nobody has</text>
+<text x="250.0" y="590.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#7F1D1D" text-anchor="start">below 90 the loss is bigger than the deposit</text>
+<rect x="700.0" y="230.0" width="240.0" height="250.0" rx="10" fill="#F3F4F6" stroke="#9CA3AF" stroke-width="1.5"/>
+<text x="820.0" y="295.1" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">10x long, 10 from 100</text>
+<text x="820.0" y="314.4" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111827" text-anchor="middle">deposit 1,000 ÷ 10 = 100</text>
+<text x="820.0" y="332.4" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111827" text-anchor="middle">buffer 0.5% × 1,000 = 5</text>
+<text x="820.0" y="350.3" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Liquidation price</text>
+<text x="820.0" y="369.6" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111827" text-anchor="middle">100 × (1 − 0.1 + 0.005)</text>
+<text x="820.0" y="387.6" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#111827" text-anchor="middle">= 90.5</text>
+<text x="820.0" y="405.5" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#111827" text-anchor="middle">Bankruptcy price</text>
+<text x="820.0" y="424.8" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111827" text-anchor="middle">100 × (1 − 0.1) = 90</text>
+</svg>

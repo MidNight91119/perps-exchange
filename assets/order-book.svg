@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-label="An order book with asks 105x3, 102x4, 100x3 and a market long of 10 filling 3 at 100, 4 at 102 and 3 at 105, average 102.3.">
+<title>An order book with asks 105x3, 102x4, 100x3 and a market long of 10 filling 3 at 100, 4 at 102 and 3 at 105, average 102.3.</title>
+<defs><marker id="ah93C5FD" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#93C5FD"/></marker><marker id="ah2563EB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#2563EB"/></marker><marker id="ahD97706" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#D97706"/></marker></defs>
+<rect x="1" y="1" width="958" height="518" rx="16" fill="#FFFFFF" stroke="#E5E7EB" stroke-width="2"/>
+<text x="32" y="46" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="22" font-weight="700" fill="#111827">The order book, and a market order walking it</text>
+<text x="32" y="72" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#6B7280">Test T05: three asks rest on the book, then a market long for 10 arrives. Bids are example values.</text>
+<text x="130.0" y="110.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">price</text>
+<text x="250.0" y="110.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">quantity</text>
+<text x="350.0" y="110.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="middle">side</text>
+<rect x="60.0" y="122.0" width="340.0" height="38.0" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+<text x="130.0" y="147.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#7F1D1D" text-anchor="middle">105</text>
+<text x="250.0" y="147.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#7F1D1D" text-anchor="middle">3</text>
+<text x="350.0" y="147.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#7F1D1D" text-anchor="middle">ask</text>
+<rect x="60.0" y="166.0" width="340.0" height="38.0" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+<text x="130.0" y="191.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#7F1D1D" text-anchor="middle">102</text>
+<text x="250.0" y="191.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#7F1D1D" text-anchor="middle">4</text>
+<text x="350.0" y="191.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#7F1D1D" text-anchor="middle">ask</text>
+<rect x="60.0" y="210.0" width="340.0" height="38.0" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.5"/>
+<text x="130.0" y="235.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#7F1D1D" text-anchor="middle">100</text>
+<text x="250.0" y="235.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#7F1D1D" text-anchor="middle">3</text>
+<text x="350.0" y="235.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#7F1D1D" text-anchor="middle">best ask</text>
+<rect x="60.0" y="292.0" width="340.0" height="38.0" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="130.0" y="317.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#14532D" text-anchor="middle">99</text>
+<text x="250.0" y="317.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#14532D" text-anchor="middle">5</text>
+<text x="350.0" y="317.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#14532D" text-anchor="middle">best bid</text>
+<rect x="60.0" y="336.0" width="340.0" height="38.0" rx="8" fill="#DCFCE7" stroke="#16A34A" stroke-width="1.5"/>
+<text x="130.0" y="361.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#14532D" text-anchor="middle">98</text>
+<text x="250.0" y="361.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#14532D" text-anchor="middle">2</text>
+<text x="350.0" y="361.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#14532D" text-anchor="middle">bid</text>
+<text x="230.0" y="276.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="middle">spread = 100 − 99 = 1</text>
+<polyline points="402.0,141.0 516.0,141.0" fill="none" stroke="#93C5FD" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#ah93C5FD)"/>
+<rect x="520.0" y="122.0" width="300.0" height="38.0" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<circle cx="545.0" cy="141.0" r="13" fill="#2563EB"/>
+<text x="545.0" y="146.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="570.0" y="147.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="start">3 × 105 = 315</text>
+<polyline points="402.0,185.0 516.0,185.0" fill="none" stroke="#93C5FD" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#ah93C5FD)"/>
+<rect x="520.0" y="166.0" width="300.0" height="38.0" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<circle cx="545.0" cy="185.0" r="13" fill="#2563EB"/>
+<text x="545.0" y="190.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="570.0" y="191.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="start">4 × 102 = 408</text>
+<polyline points="402.0,229.0 516.0,229.0" fill="none" stroke="#93C5FD" stroke-width="1.5" stroke-linejoin="round" stroke-dasharray="6 5" marker-end="url(#ah93C5FD)"/>
+<rect x="520.0" y="210.0" width="300.0" height="38.0" rx="8" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<circle cx="545.0" cy="229.0" r="13" fill="#2563EB"/>
+<text x="545.0" y="234.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="570.0" y="235.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1E3A8A" text-anchor="start">3 × 100 = 300</text>
+<polyline points="848.0,229.0 848.0,141.0" fill="none" stroke="#2563EB" stroke-width="2" stroke-linejoin="round" marker-end="url(#ah2563EB)"/>
+<text x="858.0" y="182.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">cheapest</text>
+<text x="858.0" y="198.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="400" fill="#6B7280" text-anchor="start">first</text>
+<rect x="520.0" y="262.0" width="300.0" height="58.0" rx="10" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.5"/>
+<text x="670.0" y="285.4" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#1E3A8A" text-anchor="middle">10 filled for 1,023</text>
+<text x="670.0" y="306.1" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#1E3A8A" text-anchor="middle">average entry 102.3</text>
+<rect x="520.0" y="360.0" width="300.0" height="56.0" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.5"/>
+<text x="670.0" y="382.4" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#78350F" text-anchor="middle">Incoming: market long 10</text>
+<text x="670.0" y="403.1" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" font-weight="400" fill="#78350F" text-anchor="middle">the taker</text>
+<polyline points="520.0,388.0 440.0,388.0 440.0,240.0 404.0,240.0" fill="none" stroke="#D97706" stroke-width="2" stroke-linejoin="round" marker-end="url(#ahD97706)"/>
+<text x="480.0" y="448.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#6B7280" text-anchor="middle">It takes the cheapest ask first and pays each maker the price on their order.</text>
+<text x="480.0" y="488.0" font-family="Inter, 'Segoe UI', -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#111827" text-anchor="middle">Makers: orders resting on the book.   Taker: the order that arrives and matches them.</text>
+</svg>

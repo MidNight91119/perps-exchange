@@ -15,18 +15,7 @@ short with leverage. That makes the exchange responsible for three things that m
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    U[Trader] -->|POST /api/orders| API[HTTP API<br/>net/http]
-    API --> ME[Matching engine<br/>price-time priority]
-    ME --> OB[(Order book<br/>bids high→low<br/>asks low→high)]
-    ME --> R[Risk: margin,<br/>positions, PnL]
-    IDX[Binance index price] --> MP[Mark price]
-    MP --> R
-    MP --> F[Funding]
-    R --> L[Liquidation]
-    L --> INS[(Insurance fund)]
-```
+![Architecture: trader to HTTP API to the matching engine and order book; fills feed risk; an outside index sets the mark price, which drives PnL, funding and liquidation; liquidation feeds the insurance fund and ADL](assets/architecture.svg)
 
 | route | purpose |
 | --- | --- |
@@ -45,13 +34,19 @@ flowchart LR
 **Price-time priority.** An incoming long matches the cheapest ask first; a short matches the highest bid
 first. At the same price, the oldest order fills first. This is what makes an exchange fair and predictable.
 
+![A market long of 10 walks the asks from the cheapest: 3 at 100, 4 at 102, 3 at 105, average 102.3](assets/order-book.svg)
+
 **Margin is locked before matching, not after.** Required margin is `notional / leverage`. The order is rejected
 before it touches the book if the user can't cover it, and any excess is released when the fill happens at a
 better price than the order asked for.
 
+![Order pipeline: post-only check, margin check, plan the fills, affordability at real prices, commit, then cancel or rest the remainder](assets/order-pipeline.svg)
+
 **Liquidate on mark price, not last trade.** One trader can move the last traded price with a small order. The
 mark price follows an external index (Binance), so nobody can force another trader's liquidation by printing
 one bad trade.
+
+![A 10x long from 100: deposit left at each price down to the 90.5 liquidation price and the 90 bankruptcy price](assets/liquidation.svg)
 
 **Funding keeps the perp near spot.** When funding is positive, longs pay shorts; when negative, shorts pay
 longs. The payment can itself push a trader below maintenance margin, so funding runs the liquidation check.
@@ -72,6 +67,8 @@ bun install && bun run test   # black-box contract suite in tests/, runs against
 [Project notes on Ayush Bhagwat’s portfolio](https://ayushbhagwat.com/projects/perps-exchange)
 
 ## Roadmap
+
+![Contract tests passing per milestone, from 3 at v0 to the ceiling of 24](assets/milestones.svg)
 
 - [x] v0: users, balances, order book, resting limit orders with margin locked
 - [ ] v1: matching: limit and market orders, partial fills, post-only, margin used and released
